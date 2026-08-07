@@ -13,8 +13,6 @@ build/
 # .env holds real secrets (DB URL, JWT secret, Resend key). Committing
 # it is one of the most common real-world security breaches.
 # We DO commit .env.example (no real values) as documentation.
-.env
-.env.*
 !.env.example
 
 # ── Logs ────────────────────────────────────────────────────────
@@ -37,3 +35,5 @@ Thumbs.db
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+.gitignore
+config.bat
